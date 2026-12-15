@@ -1,0 +1,28 @@
+﻿# ESP-IDF build & config
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Python DSP environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials & local secrets
+secrets.h
+.env
+
+# Raw CSI captures & local logs
+data/*
+!data/.gitkeep
+*.bin
+*.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
